@@ -1,7 +1,6 @@
-# NeoDash Wiki
 This wiki contains information on getting started with NeoDash - a dashboard builder for Neo4j.
 
-## Quick Start
+# Quick Start
 Choose an option to run NeoDash:
 
 1. The latest version is always available online: https://neodash.graphapp.io
