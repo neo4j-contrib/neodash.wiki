@@ -1,2 +1,21 @@
-# NeoDash documentation
-Detailed documentation and examples will be posted here.
+# NeoDash Wiki
+This wiki contains information on getting started with NeoDash - a dashboard builder for Neo4j.
+
+## Quick Start
+Choose an option to run NeoDash:
+
+1. The latest version is always available online: https://neodash.graphapp.io
+2. Neo4j Desktop: Install it from the [Graph App Gallery](https://install.graphapp.io)
+3. Using Docker: 
+    ```
+    docker pull nielsdejong/neodash:latest 
+    docker run -it --rm -p 5005:5005 nielsdejong/neodash
+    ```
+4. Build it yourself:
+    ```
+    git clone https://github.com/nielsdejong/neodash
+    npm install 
+    npm run dev
+    ```
+
+NeoDash connects to any recent version of the Neo4j database. (Neo4j 4.0 or later). The quickest way to get started is to create a free cloud database on [Neo4j Aura](https://neo4j.io).
