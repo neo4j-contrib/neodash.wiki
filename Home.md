@@ -4,13 +4,13 @@ This wiki contains information on getting started with NeoDash - a dashboard bui
 - To start building dashboards, see the [User Guide](./User-Guide).
 - For deployment/configuration, see the [Deployment Guide](./Deployment-Guide).
 - To extend NeoDash, check out the [Developer Guide](./Developer-Guide).
-- For related blog posts/videos, see [Further Reading](./Further-Reading).
+- For related blog posts/videos, see [Web Content](./Web-Content).
 
 # Quick Start
 Choose an option to run NeoDash:
 
-1. The latest version is always available online: https://neodash.graphapp.io
-2. Neo4j Desktop: Install it from the [Graph App Gallery](https://install.graphapp.io)
+1. The latest version is always available online: https://neodash.graphapp.io.
+2. Neo4j Desktop: Install it from the [Graph App Gallery](https://install.graphapp.io).
 3. Using Docker: 
     ```
     docker pull nielsdejong/neodash:latest 
