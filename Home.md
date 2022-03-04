@@ -1,6 +1,6 @@
-# NeoDash Documentation
 This wiki contains information on getting started with NeoDash - a dashboard builder for Neo4j.
 
+- [Developer Guide](./Developer-Guide)
 # Quick Start
 Choose an option to run NeoDash:
 
