@@ -30,8 +30,9 @@ The table report supports the following additional features:
 - automatic pagination of rules.
 - Sorting/filtering by clicking on the table headers.
 
+---------------
+**Examples**
 
-<b style="font-size: 20px"> Examples</b>
 
 ```
 MATCH (n:Movie)<-[:ACTED_IN]-(p:Person)
@@ -47,6 +48,7 @@ RETURN n, collect(p.name) as actors LIMIT 200
 
 ![Table with nodes / collections](./img/table2.png)
 
+---------------------
 **Advanced Settings**
 | Name | Type | Default Value | Description |
 |------|------|---------|-------------|
