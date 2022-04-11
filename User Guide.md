@@ -31,7 +31,7 @@ The table report supports the following additional features:
 - Sorting/filtering by clicking on the table headers.
 
 
-<h3> Examples</h3>
+<b style="font-size: 20px"> Examples</b>
 
 ```
 MATCH (n:Movie)<-[:ACTED_IN]-(p:Person)
