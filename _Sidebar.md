@@ -1,4 +1,4 @@
-# User Guide
+## User Guide
 - **[Getting Started](Getting Started)**
 - **[Dashboards](Dashboards)**
 - **[Pages](Pages)**
