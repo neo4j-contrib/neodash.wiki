@@ -1,14 +1,15 @@
-==
-The table report will render all the data returned by the Cypher query. This includes simple data like numbers or text, but also Neo4j native data like nodes, relationships, and paths.
+The most common report in a dashboard is often a simple table view.
+NeoDash contains a powerful table component that can render all the data returned by a Cypher query. This includes simple data like numbers or text, but also Neo4j native data like nodes, relationships, and paths.
 
 The table report supports the following additional features:
 - automatic pagination of rules.
 - Sorting/filtering by clicking on the table headers.
+- Downloading your data as a CSV file.
 
----------------
-**Examples**
+## Examples
 
 
+### Basic Table
 ```
 MATCH (n:Movie)<-[:ACTED_IN]-(p:Person)
 RETURN n.title, n.released, count(p) as actors
@@ -16,6 +17,7 @@ RETURN n.title, n.released, count(p) as actors
 
 ![Basic Table](./img/table1.png)
 
+### Table with nodes / collections
 ```
 MATCH (n:Movie)<-[:ACTED_IN]-(p:Person)
 RETURN n, collect(p.name) as actors LIMIT 200
@@ -24,7 +26,8 @@ RETURN n, collect(p.name) as actors LIMIT 200
 ![Table with nodes / collections](./img/table2.png)
 
 ---------------------
-**Advanced Settings**
+## Advanced Settings
+
 | Name | Type | Default Value | Description |
 |------|------|---------|-------------|
 | Transpose Rows & Columns |  on/off  |  off | when activated, transposes the rows and columns of the table. This means that each of the returned rows from Neo4j will be shown as a column instead of a row.  |
@@ -33,7 +36,7 @@ RETURN n, collect(p.name) as actors LIMIT 200
 | Auto-run query |  on/off  | on | when activated automatically runs the query when the report is displayed. When set to 'off', the query is displayed and will need to be executed manually.  |
 
 
-**Rule-Based Styling**
+## Rule-Based Styling
 Using the (link)Rule-Based Styling menu, style rules can be applied to the table. 
 - row background color
 - row text color

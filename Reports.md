@@ -5,3 +5,6 @@ A report...
 **Resize**
 
 **Re-order**
+
+
+## Rule-Based Styling
