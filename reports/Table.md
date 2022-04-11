@@ -1,0 +1,42 @@
+## Table report
+
+The table report will render all the data returned by the Cypher query. This includes simple data like numbers or text, but also Neo4j native data like nodes, relationships, and paths.
+
+The table report supports the following additional features:
+- automatic pagination of rules.
+- Sorting/filtering by clicking on the table headers.
+
+---------------
+**Examples**
+
+
+```
+MATCH (n:Movie)<-[:ACTED_IN]-(p:Person)
+RETURN n.title, n.released, count(p) as actors
+```
+
+![Basic Table](./img/table1.png)
+
+```
+MATCH (n:Movie)<-[:ACTED_IN]-(p:Person)
+RETURN n, collect(p.name) as actors LIMIT 200
+```
+
+![Table with nodes / collections](./img/table2.png)
+
+---------------------
+**Advanced Settings**
+| Name | Type | Default Value | Description |
+|------|------|---------|-------------|
+| Transpose Rows & Columns |  on/off  |  off | when activated, transposes the rows and columns of the table. This means that each of the returned rows from Neo4j will be shown as a column instead of a row.  |
+| Relative Column Sizes |  List of numbers | [1, 1, 1, ...] | The relative width between each of the columns in the table. For example, if the first column should be twice the width of the 2nd and 3rd, this will be set to "[2, 1, 1]". |
+| Enable CSV Download |  on/off  |  off | when activated, displays a button on the bottom right of the table footer. This button lets the user download the complete set of table results (all pages) as a CSV file. |
+| Auto-run query |  on/off  | on | when activated automatically runs the query when the report is displayed. When set to 'off', the query is displayed and will need to be executed manually.  |
+
+
+**Rule-Based Styling**
+Using the (link)Rule-Based Styling menu, style rules can be applied to the table. 
+- row background color
+- row text color
+- field color
+- field background color
