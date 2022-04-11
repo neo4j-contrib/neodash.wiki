@@ -1,10 +1,10 @@
 # User Guide
-- Getting Started
-- Dashboards
-- Pages
-- Reports
-    - Table
-    - Graph
+Getting Started
+Dashboards
+Pages
+Reports
+- Table
+- Graph
 
 # Developer Guide
 ## ...
