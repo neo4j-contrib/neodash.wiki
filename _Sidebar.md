@@ -1,7 +1,7 @@
 # User Guide
-Getting Started
-[Dashboards](Dashboards)
-Pages
+### [Getting Started](Getting Started)
+### [Dashboards](Dashboards)
+### [Pages](Pages)
 Reports
 - Table
 - Graph
