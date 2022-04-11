@@ -1,5 +1,4 @@
 
-## Graph
 The graph report will render all returned nodes, relationships and paths in a force-directed graph layout. This includes collections (lists) of these objects. 
 
 The library `react-force-graph` is used to create the visualizations. Depending on your browser, the visualization should be able to handle drawing 1000-3000 nodes/relationships with custom styling options.

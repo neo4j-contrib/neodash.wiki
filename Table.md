@@ -1,5 +1,4 @@
-## Table report
-
+==
 The table report will render all the data returned by the Cypher query. This includes simple data like numbers or text, but also Neo4j native data like nodes, relationships, and paths.
 
 The table report supports the following additional features:
