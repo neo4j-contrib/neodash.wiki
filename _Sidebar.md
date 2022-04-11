@@ -23,6 +23,7 @@
 - [Adding Visualizations](<Adding Visualizations>)
 - [Extending Application Logic](<Extending Application Logic>)
 - [Testing](Testing)
+- [Contributing](Contributing)
 
 # [Deployment Guide](<Deployment Guide>)
 - [Configuration](<Configuration>)
