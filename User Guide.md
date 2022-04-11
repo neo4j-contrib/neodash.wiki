@@ -31,7 +31,8 @@ The table report supports the following additional features:
 - Sorting/filtering by clicking on the table headers.
 
 
-**Examples**
+<h3> Examples</h3>
+
 ```
 MATCH (n:Movie)<-[:ACTED_IN]-(p:Person)
 RETURN n.title, n.released, count(p) as actors
