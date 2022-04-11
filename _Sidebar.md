@@ -1,6 +1,6 @@
 # User Guide
 Getting Started
-[Dashboards](./user-guide/Dashboards)
+[Dashboards](Dashboards)
 Pages
 Reports
 - Table
