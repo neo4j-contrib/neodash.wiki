@@ -1,8 +1,15 @@
 # Dashboards 
 
-**Settings**
+## Dashboard Management
+**Save**
 
-**Parameters**
+**Load**
+
+**Share**
+
+## Settings
+
+## Parameters
 
 # Pages
 # Reports
@@ -13,17 +20,9 @@
 
 **Re-order**
 
-# Dashboard Management
-**Save**
-
-**Load**
-
-**Share**
-
-# Standalone mode
 
 
-# Table report
+## Table report
 
 The table report will render all the data returned by the Cypher query. This includes simple data like numbers or text, but also Neo4j native data like nodes, relationships, and paths.
 
@@ -63,7 +62,7 @@ Using the (link)Rule-Based Styling menu, style rules can be applied to the table
 - field color
 - field background color
 
-# Graph
+## Graph
 The graph report will render all returned nodes, relationships and paths in a force-directed graph layout. This includes collections (lists) of these objects. 
 
 The library `react-force-graph` is used to create the visualizations. Depending on your browser, the visualization should be able to handle drawing 1000-3000 nodes/relationships with custom styling options.
@@ -204,3 +203,7 @@ Match (m:...
 
 ## Advanced Settings
 | name | type | default | description |
+
+
+
+# Standalone mode
