@@ -1,4 +1,9 @@
-NeoDash is an open source tool for visualizing your Neo4j data. It lets you group visualizations together as dashboards, and allow for interactions between reports. The tool supports presenting your data as tables, graphs, bar charts, line charts, maps and more. It contains a Cypher editor to directly write the Cypher queries that populate the reports. You can save dashboards to your database, and share them with others.
+NeoDash is an open source tool for visualizing your Neo4j data. It lets you group visualizations together as dashboards, and allow for interactions between reports. The tool supports presenting your data as tables, graphs, bar charts, line charts, maps and more. 
+
+![Dashboard](./img/dashboard.png)
+
+
+NeoDash contains a Cypher editor to directly write the Cypher queries that populate the reports. You can save dashboards to your database, and share them with others.
 
 
 - [Quickstart](Quickstart) tells you how to get started with NeoDash right away.
