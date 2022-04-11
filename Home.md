@@ -26,7 +26,7 @@ Choose an option to run NeoDash:
 NeoDash connects to any recent version of the Neo4j database. (Neo4j 4.0 or later). The quickest way to get started is to create a free cloud database on [Neo4j Aura](https://neo4j.io).
 
 # Feature Requests / Bugs
-If you have a request for a feature, or have found a bug, consider creating an [issue](https://github.com/nielsdejong/neodash/issues) on GitHub. Please include a [Debug Report](./Developer-Guide/Debug-Report) if available.
+If you have a request for a feature, or have found a bug, consider creating an [issue](https://github.com/nielsdejong/neodash/issues) on GitHub. Please include a [Debug Report](./Developer-Guide#debug-report) if available.
 
 # Contributing 
 Contributions to the project are highly welcomed. Please consider creating a [PR](https://github.com/nielsdejong/neodash/pulls). Ensure you work on the `develop` branch, and set the merge base to `develop` as well. For tips on getting started, see the [Developer Guide](./Developer-Guide).
