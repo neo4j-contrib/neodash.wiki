@@ -37,8 +37,8 @@ RETURN n, collect(p.name) as actors LIMIT 200
 
 
 ## Rule-Based Styling
-Using the (link)Rule-Based Styling menu, style rules can be applied to the table. 
-- row background color
-- row text color
-- field color
-- field background color
+Using the [Rule-Based Styling](Reports#rule-based-styling) menu, style rules can be applied to the report in four ways:
+- The background color of an entire row in a table.
+- The text color of an entire row in a table.
+- The background color of a single cell in the table.
+- The text color of a single cell in the table.
