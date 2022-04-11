@@ -1,10 +1,20 @@
 ## [User Guide](<User Guide>)
-- **[Quickstart](Quickstart)**
-- **[Dashboards](Dashboards)**
-- **[Pages](Pages)**
-- **[Reports](Reports)**
+- [Quickstart](Quickstart)
+- [Dashboards](Dashboards)
+- [Pages](Pages)
+- [Reports](Reports)
     - [Table](Table)
     - [Graph](Graph)
+    - [Bar Chart](<Bar Chart>)
+    - [Pie Chart](<Pie Chart>)
+    - [Line Chart](<Line Chart>)
+    - [Map](<Map>)
+    - [Single Value](<Single Value>)
+    - [Raw JSON](<Raw JSON>)
+    - [Parameter Select](<Parameter Select>)
+    - [iFrame](iFrame)
+    - [Markdown](Markdown)
+- [Standalone Mode](<Standalone Mode>)
 
 # Developer Guide
 ## ...
