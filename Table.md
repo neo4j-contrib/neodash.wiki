@@ -2,7 +2,7 @@ The most common report in a dashboard is often a simple table view.
 NeoDash contains a powerful table component that can render all the data returned by a Cypher query. This includes simple data like numbers or text, but also Neo4j native data like nodes, relationships, and paths.
 
 The table report supports the following additional features:
-- automatic pagination of rules.
+- automatic pagination of results.
 - Sorting/filtering by clicking on the table headers.
 - Downloading your data as a CSV file.
 
@@ -37,8 +37,8 @@ RETURN n, collect(p.name) as actors LIMIT 200
 
 
 ## Rule-Based Styling
-Using the (link)Rule-Based Styling menu, style rules can be applied to the table. 
-- row background color
-- row text color
-- field color
-- field background color
+Using the [Rule-Based Styling](Reports#rule-based-styling) menu, style rules can be applied to the report in four ways:
+- The background color of an entire row in a table.
+- The text color of an entire row in a table.
+- The background color of a single cell in the table.
+- The text color of a single cell in the table.
