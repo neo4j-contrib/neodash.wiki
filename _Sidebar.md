@@ -1,5 +1,5 @@
 ## User Guide
-- **[Getting Started](Getting Started)**
+- **[Quickstart](Quickstart)**
 - **[Dashboards](Dashboards)**
 - **[Pages](Pages)**
 - **[Reports](Reports)**
