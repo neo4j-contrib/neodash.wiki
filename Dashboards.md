@@ -14,7 +14,7 @@ After startup up NeoDash, you will be given the choice to create a new dashboard
 
 ![Save/Load/Share Button](./img/saveloadshare.png)
 
-### Save
+### Save a Dashboard
 A NeoDash dashboard is, simply put, a JSON file. As an example, the default dashboard has the following structure:
 
 ```
@@ -65,13 +65,13 @@ After opening the save dialog, there are three options for saving your dashboard
 2. Save inside Neo4j. This stores a stringified representation of the dashboard as a node in the database. When using Neo4j multi-database, you will be given the choice of which database to save the dashboard in.
 3. Copy-paste the JSON file directly into a place of your choice.
 
-### Load
+### Load a Dashboard
 Just like in the save screen, a dashboard can be loaded in one of three ways:
 1. Load from a file. This requires you to select a `.json` somewhere on your computer.
 2. Load from Neo4j. This requires you to select a dashboard node stored in the database. When loading from Neo4j, you will be presented with the list of dashboards in reverse chronological order.
 3. Loading a JSON file by pasting it directly into the editor.
 
-### Share
+### Share a Dashboard
 A dashboard can be shared with other users by generating a direct link to it. This link will contain:
 - A link to the dashboard (either a direct URL or the name of the dashboard inside Neo4j).
 - (Optionally), the credentials of the database that the dashboard is reporting on. **Be warned**, when using this feature, the share link will contain the database credentials, which can be a security risk.
