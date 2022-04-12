@@ -1,4 +1,4 @@
-NeoDash is a tool for building dashboards that use Neo4j data. In NeoDash, a dashboard consists of several pages, each of which can consist of multiple reports.
+In NeoDash, a dashboard consists of several pages, each of which can consist of multiple reports.
 
 ![Dashboard](./img/dashboard2.png)
 
@@ -63,7 +63,7 @@ A NeoDash dashboard is, simply put, a JSON file. As an example, the default dash
 After opening the save dialog, there are three options for saving your dashboard:
 1. Save as a file. This triggers a download of the current dashboard as `.json` file.
 2. Save inside Neo4j. This stores a stringified representation of the dashboard as a node in the database. When using Neo4j multi-database, you will be given the choice of which database to save the dashboard in.
-3. Copy-paste the JSON file directly into a place of your choice.
+3. Copy-paste the JSON file directly.
 
 ### Load a Dashboard
 Just like in the save screen, a dashboard can be loaded in one of three ways:
@@ -97,4 +97,13 @@ This window can be used to control the followng settings:
 | Global Parameters |  No  |   {}   | The global parameters that are shared among all reports in the dashboard. See the next section for more on global parameters. |
 
 ## Parameters
-Parameters can only be set (and unset) using the 'Parameter Select' reports.
+Dashboard parameters are key-value pairs that can be used inside the queries of reports. A convention is that a dashboard parameter in NeoDash will always start with `$neodash_`. 
+
+
+Parameters can only be set (and unset) using the ['Parameter Select'](<Parameter Select>) reports. After setting a parameter, it will be available to all reports in the dashboard. A query that uses a dashboard parameter will look like this:
+
+```
+MATCH (m:Movie)<-[a:ACTED_IN]-(p:Person)
+WHERE m.title = $neodash_movie_title
+RETURN m, a, p
+```
