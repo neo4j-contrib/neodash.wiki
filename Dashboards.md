@@ -90,8 +90,11 @@ This window can be used to control the followng settings:
 | Name | Changeable | Default Value | Description |
 |------|------|---------|-------------|
 | Editable   |  Yes      | on  |  If enabled, show the dashboard in 'editing mode'. If not, show it in 'view mode'. In view mode, all editing is disabled, pages and reports can not be moved, edited or renamed.     |
-| Enable Fullscreen Report Views   | Yes |  on   |  If enabled, show the **🔳 fullscreen** button on the top-right of a report, letting users maximize a visualization.  |
+| Enable Fullscreen Report Views   | Yes |  on   |  If enabled, show the **🔳 Fullscreen** button on the top-right of a report, letting users maximize a visualization.  |
 | Maximum Query Time (seconds) |  Yes  |   20    |  The maximum time is a query is allowed to take before being cancelled automatically. Increase this if you have complex analytical queries.  |
-| Disable Row Limiting |  Yes  |   off    |  If enabled, the automatic row limiting feature of dashboards is disabled.  |
+| Disable Row Limiting |  Yes  |   off    |  If enabled, the automatic [row limiting](<Reports#row-limiting>) feature of dashboards is disabled.  |
+| Page Number |  No  |   0    |  The current page number of the dashboard being viewed. This can only be changed by switching pages in the dashboard header. |
+| Global Parameters |  No  |   {}   | The global parameters that are shared among all reports in the dashboard. See the next section for more on global parameters. |
 
 ## Parameters
+Parameters can only be set (and unset) using the 'Parameter Select' reports.
