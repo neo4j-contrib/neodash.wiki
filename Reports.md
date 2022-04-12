@@ -6,5 +6,6 @@ A report...
 
 **Re-order**
 
-
+## Running a Query
+### Row Limiting
 ## Rule-Based Styling

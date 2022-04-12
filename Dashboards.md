@@ -1,12 +1,97 @@
-A dashboard...
+NeoDash is a tool for building dashboards that use Neo4j data. In NeoDash, a dashboard consists of several pages, each of which can consist of multiple reports.
+
+![Dashboard](./img/dashboard2.png)
+
+As an example: The screenshot above shows a dashboard with three pages: "Breweries", "Beer Ratings" and "Styles". The dashboard title "My Beer Database Dashboard 🍺" is displayed on the top of the window.
+
+
+The first page is selected, and contains three reports, a table, a graph and a map. Each report can be given their own name, and has exactly one Cypher query used to populate the report. See [Reports](Reports) for more info on how reports work.
+
+
 
 ## Dashboard Management
-**Save**
+After startup up NeoDash, you will be given the choice to create a new dashboard or open an existing one (if available). After being connected, the buttons on the sidebar can be used to save, load or share a dashboard.
 
-**Load**
+![Save/Load/Share Button](./img/saveloadshare.png)
 
-**Share**
+### Save
+A NeoDash dashboard is, simply put, a JSON file. As an example, the default dashboard has the following structure:
 
-## Settings
+```
+{
+  "title": "",
+  "version": "2.0",
+  "settings": {
+    "pagenumber": 0,
+    "editable": true,
+    "fullscreenEnabled": true,
+    "parameters": {}
+  },
+  "pages": [
+    {
+      "title": "Main Page",
+      "reports": [
+        {
+          "title": "Hi there 👋",
+          "query": "**This is your first dashboard!** \n \nYou can click (⋮) to edit this report, or add a new report to get started. You can run any Cypher query directly from each report and render data in a variety of formats. \n \nTip: try _renaming_ this report by editing the title text. You can also edit the dashboard header at the top of the screen.\n\n\n",
+          "width": 3,
+          "type": "text",
+          "height": 3,
+          "selection": {},
+          "settings": {}
+        },
+        {
+          "title": "",
+          "query": "MATCH (n)-[e]->(m) RETURN n,e,m LIMIT 20\n\n\n",
+          "width": 3,
+          "type": "graph",
+          "height": 3,
+          "selection": {
+            "Movie": "title",
+            "Genre": "name"
+          },
+          "settings": {
+            "nodePositions": {}
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
+After opening the save dialog, there are three options for saving your dashboard:
+1. Save as a file. This triggers a download of the current dashboard as `.json` file.
+2. Save inside Neo4j. This stores a stringified representation of the dashboard as a node in the database. When using Neo4j multi-database, you will be given the choice of which database to save the dashboard in.
+3. Copy-paste the JSON file directly into a place of your choice.
+
+### Load
+Just like in the save screen, a dashboard can be loaded in one of three ways:
+1. Load from a file. This requires you to select a `.json` somewhere on your computer.
+2. Load from Neo4j. This requires you to select a dashboard node stored in the database. When loading from Neo4j, you will be presented with the list of dashboards in reverse chronological order.
+3. Loading a JSON file by pasting it directly into the editor.
+
+### Share
+A dashboard can be shared with other users by generating a direct link to it. This link will contain:
+- A link to the dashboard (either a direct URL or the name of the dashboard inside Neo4j).
+- (Optionally), the credentials of the database that the dashboard is reporting on. **Be warned**, when using this feature, the share link will contain the database credentials, which can be a security risk.
+- If the dashboard should be viewed in 'editor mode', or 'standalone mode'. The latter configures neodash to run in a stripped down UI without any of the editor features enabled.
+
+When creating a NeoDash deployment on a production database, it is not recommended to use the 'Share' feature. Rather, set up a dedicated standalone deployment of NeoDash. See [Standalone Mode](<Standalone Mode>) for more infomation.
+
+## Dashboard Settings
+Settings for the entire dashboard can be accessed by clicking the **Settings ⚙️** button in the dashboard sidebar.
+
+![Dashboard Settings](./img/dashboardsettings.png)
+
+This window can be used to control the followng settings:
+
+
+| Name | Changeable | Default Value | Description |
+|------|------|---------|-------------|
+| Editable   |  Yes      | on  |  If enabled, show the dashboard in 'editing mode'. If not, show it in 'view mode'. In view mode, all editing is disabled, pages and reports can not be moved, edited or renamed.     |
+| Enable Fullscreen Report Views   | Yes |  on   |  If enabled, show the **🔳 fullscreen** button on the top-right of a report, letting users maximize a visualization.  |
+| Maximum Query Time (seconds) |  Yes  |   20    |  The maximum time is a query is allowed to take before being cancelled automatically. Increase this if you have complex analytical queries.  |
+| Disable Row Limiting |  Yes  |   off    |  If enabled, the automatic row limiting feature of dashboards is disabled.  |
 
 ## Parameters
