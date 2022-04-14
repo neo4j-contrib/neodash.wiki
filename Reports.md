@@ -19,8 +19,9 @@ As of NeoDash 2.1, reports can be re-ordered by dragging and dropping them aroun
 ![Report](./img/movereport.gif)
 
 ## Resize Reports
-As of NeoDash 2.1, reports can be resized by 
+As of NeoDash 2.1, reports can be resized by grabbing their bottom-right corner, and dragging your mouse to the desired size.
 
+![Report](./img/resizereport.gif)
 
 ## Writing Report Queries
 
