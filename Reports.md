@@ -28,3 +28,18 @@ As of NeoDash 2.1, reports can be resized by grabbing their bottom-right corner,
 **Row Limiting**
 
 ## Rule-Based Styling
+
+
+## Report Types
+To learn more about a specific report type, see one of the following pages:
+- [Table](Table)
+- [Graph](Graph)
+- [Bar Chart](<Bar Chart>)
+- [Pie Chart](<Pie Chart>)
+- [Line Chart](<Line Chart>)
+- [Map](<Map>)
+- [Single Value](<Single Value>)
+- [Raw JSON](<Raw JSON>)
+- [Parameter Select](<Parameter Select>)
+- [iFrame](iFrame)
+- [Markdown](Markdown)
