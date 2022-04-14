@@ -14,7 +14,7 @@
     - [Parameter Select](<Parameter Select>)
     - [iFrame](iFrame)
     - [Markdown](Markdown)
-- [Further Reading](<Further Reading>)
+- [FAQ](<FAQ>)
 
 # [Developer Guide](<Developer Guide>)
 - [Installation](Installation)
