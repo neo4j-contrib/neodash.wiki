@@ -9,11 +9,36 @@ To learn more, check out the following list of resources (blogs, videos and site
 - [NeoDash 1.1 Release Overview](https://nielsdejong.nl/neo4j%20projects/2021/06/06/neodash-1.1-extensible-interactive-dashboards.html)
 - [NeoDash 1.0 Release Overview](https://nielsdejong.nl/neo4j%20projects/2020/11/16/neodash.)
 
-## 2. Is NeoDash Production Ready?
+## 2. Is NeoDash free to use?
+NeoDash is currently released under the [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0), which means you can use it for free for any purpose, including commercial use.
+
+## 3. Can I publish the dashboard that I built?
+When you're done building a dashboard and want to show to others as a read-only web page, you can set up a [Standalone Mode](<Standalone Mode>) deployment of NeoDash.
+
+If you need help setting this up, please contact the [team](mailto:niels.dejong@neo4j.com) and we can help out.
+
+## 4. Is NeoDash Production Ready?
 NeoDash is safe to be used in a production environment. 
 As it is a reporting tool, keep the following things in mind:
-- Always use read-only Neo4j accounts.
+- Always use **read-only** Neo4j accounts when connecting to a dashboard.
 - Always deploy NeoDash on https, so that an encrypted Neo4j connection can be used.
 - As NeoDash accesses Neo4j directly, make sure you only give access to the right people. As a rule of thumb, you should give NeoDash access to the people that can also see Bloom.
 
-For other questions regarding enterprise deployments (including Enterprise support), please contact [Niels De Jong](mailto:niels.dejong@neo4j.com).
+For other questions regarding setting up your own production deployment, please contact [Niels De Jong](mailto:niels.dejong@neo4j.com).
+
+## 5. Can I use NeoDash with Neo4j Community Edition?
+Yes, NeoDash can be used with any type of Neo4j deployment (On-premise, cloud, or fully managed in Neo4j Aura). We do recommend that you use the Enterprise version for production deployments, as it lets you create a dedicated read-only user for reporting.
+
+## 6. I'm missing a feature. Can I ask for help?
+Feature requests and bug reports are more than welcome. Please open an issue on [Github](https://github.com/nielsdejong/neodash/issues). Issues will be addressed on a best-effort basis.
+
+If you're looking for a specific feature with high priority, you can reach out to the [Neo4j Team](mailto:niels.dejong@neo4j.com) to discuss if we can set up a commercial feature development agreement.
+
+## 7. How can I contribute to NeoDash myself?
+NeoDash is an open-source tool that can be extended by anyone. If you are interested in contributing, please check out the [Github repository](https://github.com/nielsdejong/neodash).
+
+Aside from code contributions, we are also very happy to hear about how you use NeoDash. If you have a blog post, podcast or video of your graph dashboard, let us know!
+
+## 8. Can I get Enterprise support for NeoDash?
+Yes, please reach out to the [Neo4j Team](mailto:niels.dejong@neo4j.com) to have a chat.
+
