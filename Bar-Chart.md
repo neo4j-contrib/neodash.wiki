@@ -1,15 +1,27 @@
-A bar chart will draw categories and values in a familiar bar-layout. It accepts the following field types.
-- Category: a text field. These will be the labels on the bars. 
-- Value: a numeric field. This will be the height of the bars.
-- Group: Optionally, a second textual field. When "Grouping" is enabled in the advanced settings, the group can be used to draw a stacked bar chart, with several groups per category.
+A bar chart will draw categories and values in a familiar bar-layout. 
+The bar chart will require you to choose the following selections:
+
+- **Category**: a text field. These will be the labels on the bars. 
+- **Value**: a numeric field. This will be the height of the bars.
+- **Group**: Optionally, a second textual field. When "Grouping" is enabled in the advanced settings, the group can be used to draw a stacked bar chart, with several groups per category.
 
 
-# Examples
+## Examples
+### Simple Bar Chart
+```CYPHER
+MATCH (p:Person)-[e]->(m:Movie)
+RETURN m.title as Title, COUNT(p) as People
+```
+
+![Basic Table](./img/bar.png)
+
+### Stacked Bar Chart
+```CYPHER
 Match (n:Person)-[e]->(m:Movie)
-RETURN m.title, COUNT(p) as people
+RETURN m.title, COUNT(p) as People, type(e) as Role
+```
 
-Match (n:Person)-[e]->(m:Movie)
-RETURN m.title, COUNT(p) as people, type(e) as Group
+![Basic Table](./img/barstacked.png)
 
 ## Advanced Settings
 | name | type | default | description |
@@ -31,6 +43,6 @@ RETURN m.title, COUNT(p) as people, type(e) as Group
 |  Hide Selections         |    on/off        |    off        |    If enabled, hides the property selector (footer of the visualization).        |
 | Auto-run query |  on/off  | on | when activated automatically runs the query when the report is displayed. When set to 'off', the query is displayed and will need to be executed manually.  |
 
-## Rule based Styling
-Using Rule-Based styling, the color of a bar can be dynamically set based on the returned field values. See (link) rule based styling for more information.
-
+## Rule-Based Styling
+Using the [Rule-Based Styling](Reports#rule-based-styling) menu, the following style rules can be applied to the bar chart:
+- The color of the bar.

@@ -10,5 +10,4 @@ NeoDash contains a Cypher editor to directly write the Cypher queries that popul
 - [Dashboards](Dashboards) elaborates on how dashboards are created and used in NeoDash.
 - [Pages](Pages) explains how to manage pages inside a dashboard.
 - [Reports](Reports) contains information on how a report works, and lists the different types that can be used.
-- [Further Reading](<Further Reading>) lists some websites, blog posts and videos to dig deeper into NeoDash and its use-cases.
-
+- [Publishing](<Publishing>) explains how to publish a dashboard for others to view.

@@ -3,29 +3,36 @@ The graph report will render all returned nodes, relationships and paths in a fo
 
 The library `react-force-graph` is used to create the visualizations. Depending on your browser, the visualization should be able to handle drawing 1000-3000 nodes/relationships with custom styling options.
 
-The graph layout contains an extensive set of features:
-- drag and drop nodes
-- custom node/relationship styling
-- tooltips/inspect window on nodes/relationships.
-
+The graph layout contains an extensive set of features, including:
+- Drag and drop nodes.
+- Custom node/relationship styling.
+- Tooltips/inspect window on nodes/relationships.
 
 
 
 ## Examples
-MATCH (n:Movie)-[e]-(:Person)
-RETURN n, e, m
 
+### Basic Graph
+```
+MATCH (p:Person)-[a:ACTED_IN]->(m:Movie)
+WHERE m.title = 'The Matrix'
+RETURN p, a, m
+```
+![Basic Graph](./img/graph.png)
 
-// Virtual relationship (apoc is required)
-MATCH (P1:Person)-[e]-(n:Movie)-[e]-(:Person)
-RETURN P1, P2,
-
+## Virtual Graph (apoc is required)
+```
+MATCH (p:Person)-[:ACTED_IN]->(m:Movie)<-[:ACTED_IN]-(p2:Person)
+WHERE m.title = "The Matrix"
+RETURN p, p2, apoc.create.vRelationship(p, "KNOWS", {}, p2)
+```
+![Virtual Graph](./img/graph2.png)
 
 ## Advanced Settings
 
 | Name | Type | Default Value | Description |
 |------|------|---------|-------------|
-| Node Color Scheme   |  List      |   |    The color scheme to use for the node labels. Colors are assigned automatically (consequitevely)  to the different labels returned by the Cypher query.      |
+| Node Color Scheme   |  List      | neodash  |    The color scheme to use for the node labels. Colors are assigned automatically (consequitevely)  to the different labels returned by the Cypher query.      |
 | Node Label Color    | Text  |  black   | The color of the labels drawn on the nodes.   |
 | Node Label Font Size |  Number  |   3.5    |  Size of the labels drawn on the nodes.         |
 |  Node Size      |    Number        |         2   |   Default size of a node in the graph visualization. This size is applied if no custom size styling is defined and no Rule-Based styling is active.  |
@@ -48,4 +55,6 @@ RETURN P1, P2,
 | Auto-run query |  on/off  | on | when activated automatically runs the query when the report is displayed. When set to 'off', the query is displayed and will need to be executed manually.  |
 
 ## Rule-Based Styling
-Using the (link)Rule-Based Styling menu, style rules can be applied to the nodes in the visualization.
+Using the [Rule-Based Styling](Reports#rule-based-styling) menu, the following style rules can be applied to the graph:
+- The background color of a node.
+- The label color of a node.
