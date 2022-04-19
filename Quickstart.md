@@ -18,5 +18,8 @@ NeoDash connects to any recent version of the Neo4j database. (Neo4j 4.0 or late
 
 To get started with building your own dashboard, see the [Dashboards](Dashboards) page.
 
-## NeoDash in 5 Minutes
-![Video](https://www.youtube.com/embed/Ygzj0Y4cYm4)
+## NeoDash in Five Minutes
+The video below shows how to get started with NeoDash in 5 minutes:
+[![Youtube Video](https://img.youtube.com/vi/Ygzj0Y4cYm4/0.jpg)](https://www.youtube.com/watch?v=Ygzj0Y4cYm4)
+
+See also the [list of blog posts](./FAQ#1-how-can-i-learn-more-about-neodash) in the FAQ.
