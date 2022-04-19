@@ -1,15 +1,36 @@
-A pie chart will draw categories and values in a circular disc layout. It accepts the following field types:
-- Category: a text field. These will be the labels of the pie slices. 
-- Value: a numeric field. This will be the size of the slices.
+A pie chart will draw categories and values in a circular disc layout.
+The pie chart will require you to choose the following selections:
 
-# Examples
+- **Category**: a text field. These will be the labels on the pie slices. 
+- **Value**: a numeric field. This will be the size of the slices.
+
+The pie chart can be additionally be customized to become a donut chart, show categories as a legend, and to show the percentage of the total value of the pie. See **Advanced Settings** for more information.
+
+ 
+## Examples
+### Basic Pie Chart
+```CYPHER
 Match (n:Person)-[e]->(m:Movie)
-RETURN m.title, COUNT(p) as people
+RETURN m.title as Title, COUNT(p) as People
+LIMIT 8
+```
+
+![Pie Chart](./img/pie.png)
 
 
+### Donut Chart
+```CYPHER
+MATCH (p:Person)-[e]->(m:Movie)
+WHERE m.title = "Cloud Atlas"
+WITH TYPE(e) as Role
+RETURN Role, COUNT(Role) as Count
+```
+
+![Donut Chart](./img/piedonut.png)
 
 ## Advanced Settings
 | name | type | default | description |
+|------|------|---------|-------------|
 | Show Legend      |   on/off   |  off    |  If enabled, shows a legend on the bottom of the visualization. |
 | Auto-sort slices by value    |  on/off    |   off  |   If enabled, automatically sorts the pie slices in order of size.   |
 | Show Values in Slices     |  on/off |   off   |  If enabled, show the category values inside the pie slices.      |
@@ -26,5 +47,6 @@ RETURN m.title, COUNT(p) as people
 |  Hide Selections         |    on/off        |    off        |    If enabled, hides the property selector (footer of the visualization).        |
 | Auto-run query |  on/off  | on | when activated automatically runs the query when the report is displayed. When set to 'off', the query is displayed and will need to be executed manually.  |
 
-## Rule based Styling
-Using Rule-Based styling, the color of a pie slice can be dynamically set based on the returned field values. See (link) rule based styling for more information.
+## Rule-Based Styling
+Using the [Rule-Based Styling](Reports#rule-based-styling) menu, the following style rules can be applied to the pie chart:
+- The background color of a pie slice.
