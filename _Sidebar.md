@@ -1,4 +1,4 @@
-## [User Guide](<User Guide>)
+# [User Guide](<User Guide>)
 - [Quickstart](Quickstart)
 - [Dashboards](Dashboards)
 - [Pages](Pages)
