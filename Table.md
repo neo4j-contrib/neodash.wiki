@@ -25,7 +25,7 @@ RETURN n, collect(p.name) as actors LIMIT 200
 
 ![Table with nodes / collections](./img/table2.png)
 
----------------------
+
 ## Advanced Settings
 
 | Name | Type | Default Value | Description |
