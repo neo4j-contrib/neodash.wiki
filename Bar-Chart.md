@@ -25,6 +25,7 @@ RETURN m.title, COUNT(p) as People, type(e) as Role
 
 ## Advanced Settings
 | name | type | default | description |
+|------|------|---------|-------------|
 | Show Legend      |   on/off   |  off    |  If enabled, shows a legend at the top right of the visualization. |
 | Grouping    |  on/off    |   off  |   If enabled, lets users specify a third, grouping field. This is used to distinguish between different groups in the stacked bar chart.   |
 | Value Scale     |  List   |   linear   |  When set to symlog, uses a Symmetric logarithmic scale instead of the default linear scale.      |
