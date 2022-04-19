@@ -14,6 +14,7 @@
     - [Parameter Select](<Parameter Select>)
     - [iFrame](iFrame)
     - [Markdown](Markdown)
+- [Publish a Dashboard](<Publish a Dashboard>)
 - [FAQ](<FAQ>)
 
 # [Developer Guide](<Developer Guide>)
