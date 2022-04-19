@@ -23,9 +23,18 @@ As of NeoDash 2.1, reports can be resized by grabbing their bottom-right corner,
 
 ![Report](./img/resizereport.gif)
 
-## Writing Report Queries
+## Writing Queries
+A single Cypher query is used to populate each report. As any Cypher syntax is supported, this includes [APOC](https://neo4j.com/developer/neo4j-apoc/), [GDS](https://neo4j.com/docs/graph-data-science/current/), and even [Fabric](https://neo4j.com/docs/operations-manual/current/fabric/queries/)!
 
-**Row Limiting**
+Keep the following best practises in mind when writing your Cypher queries:
+1. Always use a `LIMIT` in your query to keep the result size manageable.
+2. Ensure you return the right data types for the right report type. For example, a graph report expects nodes and relationships, whereas a line chart expects numbers.
+
+## Row Limiting
+NeoDash has a built-in post-query **row limiter**. This means that results are truncated to a maximum number of rows, depending on the report type. The row limiter is in place to ensure that visualizations do not become too complex for the browser to handle.
+
+Note that even though the row limiter is enabled by default, rows are only limited after the query is executed. For this reason, it is recommended to use the `LIMIT` clause in your query at all times.
+
 
 ## Rule-Based Styling
 
