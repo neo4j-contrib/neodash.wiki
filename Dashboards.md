@@ -77,7 +77,7 @@ A dashboard can be shared with other users by generating a direct link to it. Th
 - (Optionally), the credentials of the database that the dashboard is reporting on. **Be warned**, when using this feature, the share link will contain the database credentials, which can be a security risk.
 - If the dashboard should be viewed in 'editor mode', or 'standalone mode'. The latter configures neodash to run in a stripped down UI without any of the editor features enabled.
 
-When creating a NeoDash deployment on a production database, it is not recommended to use the 'Share' feature. Rather, set up a dedicated standalone deployment of NeoDash. See [Standalone Mode](<Standalone Mode>) for more infomation.
+When creating a NeoDash deployment on a production database, it is not recommended to use the 'Share' feature. Rather, set up a dedicated standalone deployment of NeoDash. See [Publishing](<Publishing>) for more infomation.
 
 ## Dashboard Settings
 Settings for the entire dashboard can be accessed by clicking the **Settings ⚙️** button in the dashboard sidebar.
