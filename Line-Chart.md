@@ -1,17 +1,32 @@
+A line chart can be used to draw one or more lines in a two-dimensional plane. It requires two numeric fields:
 
+- **X-value**: a numeric field. These will be the values used as an X-coordinate.
+- **Y-Value**: a numeric field. These will be the values used as an Y-coordinate.
 
-# Line Chart
-A line chart can be used to draw one or more lines in a two-dimensional plane. It requires at least two numeric fields:
-- one numeric field to be plotted on the x-axis.
-- one or more numeric fields to be plotted on the y-axis. Each field will represent one line.
+Always ensure that the X-value are sorted in ascending order. If not, the chart will not be displayed correctly.
 
+The line chart supports plotting both simple numbers and time values on the x-axis. If you select a Neo4j datetime property on the x-axis, the chart will automatically be drawn as a time series.
+ 
+## Examples
+### Basic Line Chart (Actors born by decade)
+```
+MATCH (p:Person)
+RETURN  (p.born/10)*10 as Decade, COUNT(p) as People
+ORDER BY Decade ASC
+```
+![Basic Line Chart](./img/line1.png)
 
-# Examples
-Match (m:Movie)
-RETURN m.released as year, COUNT(m) as movies
+### Multi-Line Chart (Actors born & movies released by decade)
+```
+MATCH (p:Person)
+WITH  (p.born/10)*10 as Decade, COUNT(p) as People
+ORDER BY Decade ASC
+MATCH (m:Movie)
+WHERE (m.released/10)*10 = Decade
+RETURN Decade, People, COUNT(DISTINCT m) as Movies
+```
 
-Match (m:...
-(Something with multi select)
+![Multi Line Chart](./img/line2.png)
 
 
 ## Advanced Settings
