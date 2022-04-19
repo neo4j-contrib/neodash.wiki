@@ -37,7 +37,23 @@ Note that even though the row limiter is enabled by default, rows are only limit
 
 
 ## Rule-Based Styling
+On several report types, rule-based styling can be applied to the visualization. To do this, open up the report settings, Then, click the **Rule-Based Styling** button on the bottom right (marked with the red circle):
 
+![Report](./img/rulebasedstylingbutton.png)
+
+This will open up the rule definition window. Inside this screen, a list of rules can be defined. Each rule will have the following structure:
+
+```IF [CONDITION] THEN [STYLE]```
+
+![Report](./img/rulebasedstyling.png)
+
+Conditions are always based on one of the return fields of the query. This can be a simple field (text, number) or a node property. Style rules are (as of NeoDash 2.1) always color-based.
+
+For example, the following rule will set the color of all `Warning` nodes to red:
+
+```IF Warning.level = "critical" THEN 'Node Color' = "red"``` 
+
+Ultimately, it is important to understand that the order of the rules is important. If a node matches multiple rules, the first rule that matches will be used. If no rules are matched, the default style will be used.
 
 ## Report Types
 To learn more about a specific report type, see one of the following pages:
