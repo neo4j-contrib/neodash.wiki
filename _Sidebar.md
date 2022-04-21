@@ -15,6 +15,7 @@
     - [iFrame](iFrame)
     - [Markdown](Markdown)
 - [Publishing](<Publishing>)
+- [Bloom Integration](<Bloom Integration>)
 - [FAQ](<FAQ>)
 
 # [Developer Guide](<Developer Guide>)
