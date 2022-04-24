@@ -12,10 +12,9 @@ NeoDash enables the Build, Publish, View workflow by having two seperate deploym
 1. An "editor" deployment for the build phase.
 2. A "viewer" deployment for the view phase.
 
-The editor deployment is the app you are using from Neo4j Desktop, from [https://neodash.graphapp.io](https://neodash.graphapp.io), or from your own deployment.
+The **editor** deployment is the app you are using from Neo4j Desktop, from [https://neodash.graphapp.io](https://neodash.graphapp.io), or from your own deployment.
 
-The viewer deployment will require some configuration to be set up.
-Simply put, you create a copy of NeoDash that has the following configured:
+The **viewer** deployment will require some configuration to be set up. These three configurations must be set for NeoDash to be able to run in 'View' mode:
 1. A flag telling the app to disable all editing features.
 2. A hardcoded Neo4j database to connect to.
 3. A hardcoded dashboard to load.
