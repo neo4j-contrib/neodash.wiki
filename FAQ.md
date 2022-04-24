@@ -5,9 +5,13 @@ To learn more, check out the following list of resources (blogs, videos and site
 - [NeoDash 2.0 - Hands On at Neo4j Live](https://www.youtube.com/watch?v=vjZ9M7JpExA)
 - [Investigating Supply Chains with NeoDash](https://medium.com/p/ddc938ff82fa)
 - [Social Recommendations with Neo4j & NeoDash](https://thatdavestevens.medium.com/social-recommendations-slack-neo4j-and-neodash-fe916588e65b)
+- [Real-Time Dashboard of Bitcoin Transactions With Neo4j and NeoDash](https://neo4j.com/developer-blog/bitcoin-transactions-dashboard-neo4j-neodash/)
+- [Exporting Spotify Playlists into Neo4j](http://blog.bruggen.com/2020/11/exporting-spotify-playlists-into-neo4j.html)
 - [NeoDash 2.0 Release Overview](https://nielsdejong.nl/neo4j%20projects/2021/12/14/neodash-2.0-a-brand-new-way-of-visualizing-neo4j-data.html)
 - [NeoDash 1.1 Release Overview](https://nielsdejong.nl/neo4j%20projects/2021/06/06/neodash-1.1-extensible-interactive-dashboards.html)
-- [NeoDash 1.0 Release Overview](https://nielsdejong.nl/neo4j%20projects/2020/11/16/neodash.)
+- [NeoDash 1.0 Release Overview](https://nielsdejong.nl/neo4j%20projects/2020/11/16/neodash)
+
+_Have a blog post about NeoDash you'd like to share? Let us know and we can add it to this list!_
 
 ## 2. Is NeoDash free to use?
 NeoDash is currently released under the [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0), which means you can use it for free for any purpose, including commercial use.

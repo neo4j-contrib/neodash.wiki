@@ -29,7 +29,7 @@ RETURN Role, COUNT(Role) as Count
 ![Donut Chart](./img/piedonut.png)
 
 ## Advanced Settings
-| name | type | default | description |
+| Name | Type | Default Value | Description |
 |------|------|---------|-------------|
 | Show Legend      |   on/off   |  off    |  If enabled, shows a legend on the bottom of the visualization. |
 | Auto-sort slices by value    |  on/off    |   off  |   If enabled, automatically sorts the pie slices in order of size.   |

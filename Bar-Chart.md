@@ -24,7 +24,7 @@ RETURN m.title, COUNT(p) as People, type(e) as Role
 ![Basic Table](./img/barstacked.png)
 
 ## Advanced Settings
-| name | type | default | description |
+| Name | Type | Default Value | Description |
 |------|------|---------|-------------|
 | Show Legend      |   on/off   |  off    |  If enabled, shows a legend at the top right of the visualization. |
 | Grouping    |  on/off    |   off  |   If enabled, lets users specify a third, grouping field. This is used to distinguish between different groups in the stacked bar chart.   |

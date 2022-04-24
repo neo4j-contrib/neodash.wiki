@@ -30,7 +30,7 @@ RETURN Decade, People, COUNT(DISTINCT m) as Movies
 
 
 ## Advanced Settings
-| name | type | default | description |
+| Name | Type | Default Value | Description |
 |------|------|---------|-------------|
 | Show Legend      |   on/off   |  off    |  If enabled, shows a legend at the top right of the visualization. |
 | Color Scheme      |  List    |   neodash  | The color scheme to use for the lines. Colors are assigned automatically to the different fields selected in the report footer.       |
