@@ -22,7 +22,6 @@ RETURN b
 ```
 MATCH (b:Brewery)-[e]->(b2:Brewery)
 RETURN b, e, b2
-
 ```
 ![Relationships on a Map](./img/map2.png)
 
