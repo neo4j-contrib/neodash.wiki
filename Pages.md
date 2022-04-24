@@ -10,4 +10,4 @@ A dashboard may have as many pages as required by the dashboard builder. To swit
 ## Editing Pages
 
 Pages can be added, renamed, and deleted by using the buttons in the dashboard header (if editing is enabled).
-Pages can additionally be re-ordered by dragging and dropping them in the header (NeoDash 2.1 and later).
+Pages can additionally be **re-ordered** by dragging and dropping them in the header.
