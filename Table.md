@@ -8,7 +8,6 @@ The table report supports the following additional features:
 
 ## Examples
 
-
 ### Basic Table
 ```
 MATCH (n:Movie)<-[:ACTED_IN]-(p:Person)
