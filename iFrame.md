@@ -15,7 +15,5 @@ To render iFrames interactively based on the dashboard state, your global dashbo
 
 | Name | Type | Default Value | Description |
 |------|------|---------|-------------|
-| Replace global parameters in URL
-|  on/off  | on | If enabled, replaces all instances of query parameters (e.g. $neodash_person_name) inside the iFrame URL. |
-| Append global parameters to iFrame URL
-|  on/off  | off | If enabled, appends the full list of global parameters as URL parameters to the specified URL. |
+| Replace global parameters in URL |  on/off  | on | If enabled, replaces all instances of query parameters (e.g. $neodash_person_name) inside the iFrame URL. |
+| Append global parameters to iFrame URL |  on/off  | off | If enabled, appends the full list of global parameters as URL parameters to the specified URL. |
