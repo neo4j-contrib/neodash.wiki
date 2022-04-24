@@ -17,6 +17,7 @@ RETURN COUNT(n)
 
 ### Text value with custom styling
 ```
+// Who's the biggest Fraudster?
 MATCH (n:Person)-[:CREATED]->(t:Transaction{fraud:true})
 RETURN n.name, COUNT(t)
 ORDER BY COUNT(t) DESC
