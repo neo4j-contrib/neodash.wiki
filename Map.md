@@ -42,7 +42,7 @@ RETURN {id: a.name, label: "Person", point: l1.point},
 
 | Name | Type | Default Value | Description |
 |------|------|---------|-------------|
-| Node Color Scheme   |  List      | neodash  |    The color scheme to use for the node labels. Colors are assigned automatically (consequitevely)  to the different labels returned by the Cypher qeuery. |
+| Node Color Scheme   |  List      | neodash  |    The color scheme to use for the node labels. Colors are assigned automatically (consequitevely)  to the different labels returned by the Cypher query. |
 | Node Marker Size | List | large | The size of the markers for the nodes on the map. One of [small, medium, large]. |
 | Node Color Property    |  Text        |   color         | Optionally, the name of the node property to map to the node color. This lets you define colors on a node-specific level, if you have a property that directly maps to the HTML color value.            |
 | Relationship Color           |   Text         |  #a0a0a0     |  The color used for drawing the relationships on the map.    |
