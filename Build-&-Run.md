@@ -29,3 +29,27 @@ docker run -it --rm -p 5005:5005 nielsdejong/neodash
 ```
 
 > Windows users may need to prefix the `docker run` command with `winpty`.
+
+
+
+## Build Docker image
+A pre-built Docker image is available [on DockerHub](https://hub.docker.com/r/nielsdejong/neodash). 
+This image is built using the default configuration (running in editor mode, without SSO).
+
+### To build the image yourself:
+
+Make sure you have a recent version of `docker` installed to build the multi-stage NeoDash image and run it.
+
+On Unix (Mac/Linux) systems:
+```
+docker build . -t neodash
+```
+
+If you use Windows, you might need to prefix the command with `winpty`:
+```
+winpty docker build . -t neodash
+```
+
+After building, you can run the image with:
+```
+docker run  -it --rm -p 5005:5005 neodash
