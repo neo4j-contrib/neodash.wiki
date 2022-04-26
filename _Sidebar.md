@@ -19,7 +19,7 @@
 - [FAQ](<FAQ>)
 
 # [Developer Guide](<Developer Guide>)
-- [Installation](Installation)
+- [Build & Run](<Build & Run>)
 - [Component Overview](<Component Overview>)
 - [Design Philosophy](<Design Philosophy>)
 - [Adding Visualizations](<Adding Visualizations>)
