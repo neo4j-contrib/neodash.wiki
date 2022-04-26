@@ -20,6 +20,8 @@
 
 # [Developer Guide](<Developer Guide>)
 - [Build & Run](<Build & Run>)
+- [Configuration](<Configuration>)
+- [Standalone Mode](<Standalone Mode>)
 - [Component Overview](<Component Overview>)
 - [Design Philosophy](<Design Philosophy>)
 - [Adding Visualizations](<Adding Visualizations>)
@@ -28,7 +30,3 @@
 - [Contributing](Contributing)
 
 # [Deployment Guide](<Deployment Guide>)
-- [Configuration](<Configuration>)
-- [Basic Deployment](<Basic Deployment>)
-- [Docker](<Docker>)
-- [Standalone Mode](<Standalone Mode>)
