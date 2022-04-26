@@ -1,12 +1,5 @@
-## Run locally with Docker
-Pull the latest image from Docker Hub to run the application locally:
-```
-# Run the application on http://localhost:5005
-docker pull nielsdejong/neodash:latest
-docker run -it --rm -p 5005:5005 nielsdejong/neodash
-```
+To start developing the application, you'll need to set up the development environment.
 
-> Windows users may need to prefix the `docker run` command with `winpty`.
 
 
 ## Run & Build using npm
@@ -26,3 +19,13 @@ To build the app for production:
 - follow the steps above to clone the repository and install dependencies.
 - execute `npm run build`. This will create a `build` folder in your project directory.
 - deploy the contents of the build folder to a web server. You should then be able to run the web app.
+
+## Run locally with Docker
+Pull the latest image from Docker Hub to run the application locally:
+```
+# Run the application on http://localhost:5005
+docker pull nielsdejong/neodash:latest
+docker run -it --rm -p 5005:5005 nielsdejong/neodash
+```
+
+> Windows users may need to prefix the `docker run` command with `winpty`.
