@@ -107,3 +107,9 @@ MATCH (m:Movie)<-[a:ACTED_IN]-(p:Person)
 WHERE m.title = $neodash_movie_title
 RETURN m, a, p
 ```
+### Deep-Linking Parameters
+For browser-based NeoDash deployments, you set NeoDash parameters by means of URL parameters. For example, when a user visits the following URL:
+```
+https://neodash.graphapp.io/?neodash_person_name=Adam
+```
+This will set the parameter `$neodash_person_name` to `Adam` after loading the dashboard. 
