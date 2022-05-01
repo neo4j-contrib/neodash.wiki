@@ -26,7 +26,6 @@ An example configuration for NeoDash (default, running in editor mode) will look
 | ssoDiscoveryUrl    |  string    |   https://example.com  |   If ssoEnabled is true & standalone mode is enabled, the URL to retrieve SSO auth config from.  |
 | standalone     |  boolean   |   false   | Determines whether to run NeoDash in editor mode (false), or reader mode (true). The terms "Reader mode" and "Standalone mode" are used interchangibly.
 | standaloneProtocol     |  string   |   neo4j   | When running in standalone mode, the protocol to used for the Neo4j driver. This shoudl be set to one of `neo4j`, `neo4j+s`, `neo4j+ssc`, `bolt`, `bolt+s`, or `bolt+ssc`.
-| standaloneProtocol     |  string   |   neo4j   | When running in standalone mode, the protocol to used for the Neo4j driver. This shoudl be set to one of `neo4j`, `neo4j+s`, `neo4j+ssc`, `bolt`, `bolt+s`, or `bolt+ssc`.
 | standaloneHost     |  string   |   localhost   | When running in standalone mode, the hostname to connect to. This should be **just** the hostname, no protocols or ports.
 | standalonePort     |  string   |   7687   | When running in standalone mode, the Bolt port to connect to. 
 | standaloneDatabase     |  string   |   neo4j   | When running in standalone mode, the database to use for reporting. Cypher queries used in reports will read data from this database.
