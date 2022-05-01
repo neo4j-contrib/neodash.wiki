@@ -26,8 +26,9 @@ The image below contains a high-level overview of the component hierarchy within
 The screenshot below has the visual components annotated with their respective names in the application.
 ![Components](./img/components.png)
 
+Note that some small variations might be present in the dashboard, depending on the report types chosen. (E.g. a specific visualization type might not have a footer)
 
-## Cards
+## A note on Cards v.s. Reports
 Whereas a user might associate a 'Card' in NeoDash to a report directly, the application has a more nuanced seggration of responsibilities;
 
 - The **Card** is responsible for positioning the component in a page.
