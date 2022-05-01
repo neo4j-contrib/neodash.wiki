@@ -4,7 +4,9 @@ The following pages will guide developers who want to dive deeper into NeoDash, 
 
 
 This guide has the following sections:
-- [Installation](Installation)
+- [Build & Run](<Build & Run>)
+- [Configuration](<Configuration>)
+- [Standalone Mode](<Standalone Mode>)
 - [Component Overview](<Component Overview>)
 - [Design Philosophy](<Design Philosophy>)
 - [Adding Visualizations](<Adding Visualizations>)
