@@ -66,6 +66,6 @@ export const REPORT_TYPES = {
 }
 ```
 
-Inspect the other entries for examples of the fields that each entry can have. Restart the application, and you should be able to select your new chart type.
+Inspect the other entries for examples of the fields that each entry can have. Restart the application, and you should be able to select your new chart type. Finally, **Cypress** can be used to develop an end-to-end test for your component in a matter of minutes. See [Testing](Testing) for more on Cypress testing. 
 
 > After you added a visualization or a new customization,  consider contributing it to the NeoDash project by creating a [Pull Request](https://github.com/nielsdejong/neodash/pulls).
