@@ -1,8 +1,10 @@
 When using a custom NeoDash deployment, there are several settings that can be configured. These mostly relate to [Standalone Mode](<Standalone Mode>) and SSO configurations.
 
-For a simple (non-Dockerized) deployment, these configuration parameters can be changed by modifying `dist/config.json` after you have built the application. When using a Docker image, these can be passed as environment variables. See [Standalone Mode](<Standalone Mode>) for detailed examples.
+For a simple (non-Dockerized) deployment, these configuration parameters can be changed by modifying `dist/config.json` after you have built the application. When Docker image, these can be passed as environment variables. See [Standalone Mode](<Standalone Mode>) for more on Docker deployments.
 
+An example configuration for NeoDash (default, running in editor mode) will look like this:
 
+```
 {
     "ssoEnabled": false,
     "ssoDiscoveryUrl": "https://example.com",
@@ -15,27 +17,33 @@ For a simple (non-Dockerized) deployment, these configuration parameters can be 
     "standaloneDashboardDatabase": "dashboards",
     "standaloneDashboardURL": ""
 }
+```
 
 ## Configuration Options
 | Name | Type | Default Value | Description |
 |------|------|---------|-------------|
 | ssoEnabled      |   boolean   |  false    |  If enabled, lets users connect to Neo4j using SSO. This requires the app to be running in standalone mode, and a valid ssoDiscoveryUrl to be set. |
 | ssoDiscoveryUrl    |  string    |   https://example.com  |   If ssoEnabled is true & standalone mode is enabled, the URL to retrieve SSO auth config from.  |
-| standalone     |  List   |   linear   |  When set to symlog, uses a Symmetric logarithmic scale instead of the default linear scale.      |
-| Min Value  |   Number   |   auto   |  If not set to "auto", this variable is minimum value for the bar chart.     |
-| stand      |   Number  |    auto  |  If not set to "auto", this variable is the maximum value for the bar chart.    |
-| Group Mode      |   List   |   stacked   | This setting determines how different groups are visualized when grouping is enabled.   If set to stacked, different groups of the same category are stacked on top of each other. If set to grouped, they are placed alongside each other.  |
-| Layout     |   List   |  vertical     |  Whether to use a vertical or horizontal bar chart layout.     |
-| Color Scheme      |  List    |     | The color scheme to use for the category groups. Colors are assigned automatically (consequitevely)  to the different groups returned by the Cypher query.       |
-|  Show Values on Bars     |  on/off    |   off   |  If enabled, shows the category value inside the respective bar.    |
-| Label Rotation (degrees)      |   number   |  45     |   the angle at which the bar labels are rotated.    |
-|  Margin Left (px) |   number  |  50     |  The margin in pixels on the left side of the visualization.    |
-|  Margin Right (px)   |   number   |  24    |   The margin in pixels on the right side of the visualization.     |
-|  Margin Top (px)    |  number     |    24  |   The margin in pixels on the top side of the visualization.     |
-|  Margin Bottom (px)  |   number   |  40    |   The margin in pixels on the bottom side of the visualization.     |
-|  Legend Width (px) | number | 128 | The width in pixels of each legend label on top of the visualization (if enabled). |
-|  Hide Selections         |    on/off        |    off        |    If enabled, hides the property selector (footer of the visualization).        |
-| Auto-run query |  on/off  | on | when activated automatically runs the query when the report is displayed. When set to 'off', the query is displayed and will need to be executed manually.  |
+| standalone     |  boolean   |   false   | Determines whether to run NeoDash in editor mode (false), or reader mode (true). The terms "Reader mode" and "Standalone mode" are used interchangibly.
+| standaloneProtocol     |  string   |   neo4j   | When running in standalone mode, the protocol to used for the Neo4j driver. This shoudl be set to one of `neo4j`, `neo4j+s`, `neo4j+ssc`, `bolt`, `bolt+s`, or `bolt+ssc`.
+| standaloneProtocol     |  string   |   neo4j   | When running in standalone mode, the protocol to used for the Neo4j driver. This shoudl be set to one of `neo4j`, `neo4j+s`, `neo4j+ssc`, `bolt`, `bolt+s`, or `bolt+ssc`.
+| standaloneHost     |  string   |   localhost   | When running in standalone mode, the hostname to connect to. This should be **just** the hostname, no protocols or ports.
+| standalonePort     |  string   |   7687   | When running in standalone mode, the Bolt port to connect to. 
+| standaloneDatabase     |  string   |   neo4j   | When running in standalone mode, the database to use for reporting. Cypher queries used in reports will read data from this database.
+| standaloneDashboardName     |  string   |   My Dashboard   | The exact name (case-sensentive) of the dashboard to be loaded when running in standalone mode. This must be a dashboard that is saved as a node in the graph.
+| standaloneDashboardDatabase     |  string   |   neo4j  | The name of the Neo4j database that contains the saved dashboard node. This is neo4j by default, _unless you are using Neo4j Enterprise Edition_, which lets you use multiple databases.
+| standaloneDashboardURL     |  string   |   neo4j  | If you do not save a dashboard inside Neo4j and would like to run a standalone mode deployment with a dashboard from a URL, set this parameter to the complete URL pointing to the dashboard JSON.
+
+## Configuring SSO
+NeoDash can use SSO as an alternative for password-based sign-in, if your Neo4j database is enabled to use single sign on. To enable SSO, set `ssoEnabled` to `true`. Then, set `ssoDiscoveryUrl` to the place where your `discovery.json` is located (This will often be the hostname of your database, appended by `/discovery.json`).
 
 
-## SSO
+> Note that SSO is only available when Standalone Mode is enabled.
+
+## Configuring Standalone Mode
+Standalone mode, or reader-mode, overrides the functionality of NeoDash, allowing you to deploy a fixed dashboard to users. Standalone mode can be enabled by changing the `standalone` config parameter:
+
+- If standalone mode is `false`, all other configuration parameters are ignored. NeoDash will run in Editor mode, and require a manual sign-in.
+- If standalone mode is `true`, NeoDash will read all configuration parameters. A **fixed dashboard** will be auto-loaded, and no changes to the dashboard can be made. There are two types of valid standalone deployments:
+    - A standalone deployment that **reads the fixed dashboard from Neo4j**. The `standaloneDashboardName` and `standaloneDashboardDatabase` config parameters are used to define these.
+    - A standalone deployment that **reads the fixed dashboard from a URL**.  The `standaloneDashboardURL` config parameter is used to define this.

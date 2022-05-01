@@ -1,6 +1,4 @@
-The following pages will guide developers who want to dive deeper into NeoDash, and extend it for their own needs.
--  If you're only looking for help on running NeoDash, see the [Quickstart](<Quickstart>) page.
-- If you need tips on deploying NeoDash in your own environment, see the [Deployment Guide](<Deployment Guide>).
+The following pages will guide developers who want to dive deeper into NeoDash, and extend it for their own needs. In case you just want to run NeoDash, see the [Quickstart](<Quickstart>) page.
 
 
 This guide has the following sections:
