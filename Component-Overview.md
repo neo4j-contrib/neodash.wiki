@@ -1,6 +1,10 @@
 
 
 The image below contains a high-level overview of the component hierarchy within the application. The following conceptual building blocks are used to create the interface:
+
+![NeoDash Component Hierarchy](./img/component-hierarchy.png)
+
+
 - **Application** - highest level in the component structure. Handles all application-level logic (e.g. initalizing the app).
 - **Modals** - all pop-up windows used by the tool. (Connection modal, save-dashboard modal, errors/warnings, etc.) 
 - **Drawer** - the sidebar on the left side of the screen. Contains buttons to perform application-level actions. 
@@ -18,4 +22,16 @@ The image below contains a high-level overview of the component hierarchy within
 - **Card Settings Footer** - the 'footer' of the card. This contains the 'advanced settings' window for reports.
 - **Charts** - the different visualizations used by the application: bar charts, tables, graphs, etc.
 
-![NeoDash Component Hierarchy](./img/component-hierarchy.png)
+
+The screenshot below has the visual components annotated with their respective names in the application.
+![Components](./img/components.png)
+
+
+## Cards
+Whereas a user might associate a 'Card' in NeoDash to a report directly, the application has a more nuanced seggration of responsibilities;
+
+- The **Card** is responsible for positioning the component in a page.
+- The **Card Content** is the core element of the card (exclusive of the title header and any optional footer).
+- A **Report** sits inside the card content, and handles the running of queries and displaying errors.
+- A **Chart** is rendered by the report and is solely responsible for rendering a specific visualization.
+

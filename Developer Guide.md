@@ -6,9 +6,9 @@ This guide has the following sections:
 - [Configuration](<Configuration>)
 - [Standalone Mode](<Standalone Mode>)
 - [Component Overview](<Component Overview>)
-- [Design Philosophy](<Design Philosophy>)
+- [Design](<Design>)
 - [Adding Visualizations](<Adding Visualizations>)
-- [Extending Application Logic](<Extending Application Logic>)
+- [State Management](<State Management>)
 - [Testing](Testing)
 - [Contributing](Contributing)
 
