@@ -41,6 +41,26 @@ NeoDash can use SSO as an alternative for password-based sign-in, if your Neo4j 
 
 > Note that SSO is only available when Standalone Mode is enabled.
 
+
+
+## Auth Provider 
+
+To set up NeoDash to use an external identity provider, you can add a /auth_provider resource to nginx (in `/conf/default.conf`):
+
+```
+location /auth_provider {
+        default_type application/json;
+        return 200 '{
+                        "auth_config" : {
+                            "oidc_providers" : [ ... ]
+                        }
+                    }';
+    }
+```
+
+For basic deployments it might suffice to route requests to `/auth_provider` on the https port of the neo4j database.
+
+
 ## Configuring Standalone Mode
 Standalone mode, or reader-mode, overrides the functionality of NeoDash, allowing you to deploy a fixed dashboard to users. Standalone mode can be enabled by changing the `standalone` config parameter:
 
