@@ -17,6 +17,8 @@ _Have a blog post about NeoDash you'd like to share? Let us know and we can add 
 ## 2. Is NeoDash free to use?
 NeoDash 2.X is available under the [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0), which means you can use it for free for any purpose, including commercial use.
 
+> Keep in mind! As NeoDash is a [Neo4j Labs](https://neo4j.com/labs/) project, it is not part of the official Neo4j product suite, and is not supported as part of a Neo4j license. (See also question #8 below...)
+
 ## 3. Can I publish the dashboard that I built?
 When you're done building a dashboard and want to show to others as a read-only web page, you can set up a [Standalone Mode](<Standalone Mode>) deployment of NeoDash.
 
@@ -44,6 +46,6 @@ NeoDash is an open-source tool that can be extended by anyone. If you are intere
 
 Aside from code contributions, we are also very happy to hear about how you use NeoDash. If you have a blog post, podcast or video of your graph dashboard, let us know!
 
-## 8. Can I get Enterprise support for NeoDash?
-Yes, please reach out to the [Neo4j Team](mailto:niels.dejong@neo4j.com) to have a chat.
+## 8. Can I get paid support for NeoDash?
+IF you require paid support, please reach out to the [Neo4j Services Team](mailto:niels.dejong@neo4j.com), and we can have a chat around a services agreement. 
 
