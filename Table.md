@@ -27,12 +27,12 @@ RETURN n, collect(p.name) as actors LIMIT 200
 
 ## Advanced Settings
 
-| Name | Type | Default Value | Description |
-|------|------|---------|-------------|
-| Transpose Rows & Columns |  on/off  |  off | when activated, transposes the rows and columns of the table. This means that each of the returned rows from Neo4j will be shown as a column instead of a row.  |
-| Relative Column Sizes |  List of numbers | [1, 1, 1, ...] | The relative width between each of the columns in the table. For example, if the first column should be twice the width of the 2nd and 3rd, this will be set to "[2, 1, 1]". |
-| Enable CSV Download |  on/off  |  off | when activated, displays a button on the bottom right of the table footer. This button lets the user download the complete set of table results (all pages) as a CSV file. |
-| Auto-run query |  on/off  | on | when activated automatically runs the query when the report is displayed. When set to 'off', the query is displayed and will need to be executed manually.  |
+| Name                     | Type            | Default Value  | Description                                                                                                                                                                  |
+| ------------------------ | --------------- | -------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Transpose Rows & Columns | on/off          | off            | when activated, transposes the rows and columns of the table. This means that each of the returned rows from Neo4j will be shown as a column instead of a row.               |
+| Relative Column Sizes    | List of numbers | [1, 1, 1, ...] | The relative width between each of the columns in the table. For example, if the first column should be twice the width of the 2nd and 3rd, this will be set to "[2, 1, 1]". |
+| Enable CSV Download      | on/off          | off            | when activated, displays a button on the bottom right of the table footer. This button lets the user download the complete set of table results (all pages) as a CSV file.   |
+| Auto-run query           | on/off          | on             | when activated automatically runs the query when the report is displayed. When set to 'off', the query is displayed and will need to be executed manually.                   |
 
 
 ## Rule-Based Styling
