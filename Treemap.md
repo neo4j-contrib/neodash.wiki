@@ -19,16 +19,13 @@ RETURN result, val
 
 
 ## Advanced Settings
-| Name                                  | Type   | Default Value | Description                                                                                                                                                 |
-| ------------------------------------- | ------ | ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Show Values on Arcs                   | on/off | off           | If enabled, show the category values inside the sunburst arcs.                                                                                              |
-| Enable interactivity                  | on/off | on            | If enabled, turn on animations when a user hovers over an arc.                                                                                              |
-| Color Scheme                          | List   |               | The color scheme to use for the arcs. Colors are assigned automatically for each of the sub-hierarchies.      |
-| Arc border width (px)                 | number | 0             | The width of the border of each arc.                                                                                                                      |
-| Margin Left (px)                      | number | 24            | The margin in pixels on the left side of the visualization.                                                                                                 |
-| Margin Right (px)                     | number | 24            | The margin in pixels on the right side of the visualization.                                                                                                |
-| Margin Top (px)                       | number | 24            | The margin in pixels on the top side of the visualization.                                                                                                  |
-| Margin Bottom (px)                    | number | 40            | The margin in pixels on the bottom side of the visualization.                                                                                               |
-| Minimum Arc Angle for Label (degrees) | number | 10            | The minimum angle of an arc needed to display a label (if labels are enabled).                                                                                   |
-| Slice Corner Radius                   | number | 3             | The rounding angle of each of the arcs in the visualization.                                                                                     |
-| Auto-run query                        | on/off | on            | When activated, automatically runs the query when the report is displayed. When set to 'off', the query is displayed and will need to be executed manually. |
+| Name                        | Type   | Default Value | Description                                                                                                                                                 |
+| --------------------------- | ------ | ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Enable interactivity        | on/off | on            | If enabled, turn on animations when a user hovers over a rectangle.                                                                                         |
+| Color Scheme                | List   |               | The color scheme to use for the rectangle. Colors are assigned automatically for each of the sub-hierarchies.                                               |
+| Rectangle border width (px) | number | 0             | The width of the border of each rectangle.                                                                                                                  |
+| Margin Left (px)            | number | 24            | The margin in pixels on the left side of the visualization.                                                                                                 |
+| Margin Right (px)           | number | 24            | The margin in pixels on the right side of the visualization.                                                                                                |
+| Margin Top (px)             | number | 24            | The margin in pixels on the top side of the visualization.                                                                                                  |
+| Margin Bottom (px)          | number | 40            | The margin in pixels on the bottom side of the visualization.                                                                                               |
+| Auto-run query              | on/off | on            | When activated, automatically runs the query when the report is displayed. When set to 'off', the query is displayed and will need to be executed manually. |
