@@ -15,7 +15,7 @@ To learn more, check out the following list of resources (blogs, videos and site
 _Have a blog post about NeoDash you'd like to share? Let us know and we can add it to this list!_
 
 ## 2. Is NeoDash free to use?
-NeoDash 2.X is available under the [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0), which means you can use it for free for any purpose, including commercial use.
+NeoDash 2.X is available under the [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0), which means you can use it for free for with your project.
 
 > Keep in mind! As NeoDash is a [Neo4j Labs](https://neo4j.com/labs/) project, it is not part of the official Neo4j product suite, and is not supported as part of a Neo4j license. (See also question #8 below...)
 
