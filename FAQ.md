@@ -46,5 +46,5 @@ NeoDash is an open-source tool that can be extended by anyone. If you are intere
 
 Aside from code contributions, we are also very happy to hear about how you use NeoDash. If you have a blog post, podcast or video of your graph dashboard, let us know!
 
-## 8. Can I get support for NeoDash?
+## 8. Can I pay for help with NeoDash?
 If you need help with your NeoDash deployment, please reach out to the [Neo4j Services Team](mailto:niels.dejong@neo4j.com). 
